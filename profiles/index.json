@@ -199,6 +199,166 @@
       "regs": 1,
       "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/discovery/indrel-modbus-lcd5-discovery-v0.1.3.json",
       "vendor": "indrel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "pjeasy",
+      "model": "easy (perfil novo v1.0.1, teste)",
+      "profileId": "carel-carel-easy-v1.0.1",
+      "protocol": "carel",
+      "regs": 113,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-carel-easy-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "pjeasy",
+      "model": "easy XL (perfil novo v1.0.0, teste)",
+      "profileId": "carel-carel-easy-xl-v1.0.0",
+      "protocol": "carel",
+      "regs": 33,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-carel-easy-xl-v1.0.0.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "ij",
+      "model": "iJF (perfil novo v1.0.4, teste)",
+      "profileId": "carel-modbus-rtu-ijf-v1.0.4",
+      "protocol": "modbus-rtu",
+      "regs": 225,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-ijf-v1.0.4.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "ij",
+      "model": "iJS (perfil novo v1.0.2, teste)",
+      "profileId": "carel-modbus-rtu-ijs-v1.0.2",
+      "protocol": "modbus-rtu",
+      "regs": 223,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-ijs-v1.0.2.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "ij",
+      "model": "iJW (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-ijw-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 265,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-ijw-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "mpxone",
+      "model": "MPXone Advanced (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-mpxone-advanced-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 300,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-mpxone-advanced-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "mpxone",
+      "model": "MPXone Basic (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-mpxone-basic-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 228,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-mpxone-basic-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "mpxone",
+      "model": "MPXone Medium (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-mpxone-medium-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 262,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-mpxone-medium-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "mpxpro",
+      "model": "MPXPRO SPM (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-mpxpro-spm-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 765,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-mpxpro-spm-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "mpxzero",
+      "model": "MPXzero Standard (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-mpxzero-standard-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 429,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-mpxzero-standard-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "mpxzero",
+      "model": "MPXzero VCC (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-mpxzero-vcc-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 494,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-mpxzero-vcc-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "upc3",
+      "model": "uPC3 EVACON (perfil novo v1.0.1, teste)",
+      "profileId": "carel-modbus-rtu-upc3-evacon-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 56,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carel-modbus-rtu-upc3-evacon-v1.0.1.json",
+      "vendor": "carel"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "sync",
+      "model": "Sync Controller (perfil novo v1.0.0, teste)",
+      "profileId": "embraco-modbus-rtu-sync-controller-v1.0.0",
+      "protocol": "modbus-rtu",
+      "regs": 11,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/embraco-modbus-rtu-sync-controller-v1.0.0.json",
+      "vendor": "embraco"
+    },
+    {
+      "deviceClass": "energy-meter",
+      "family": "multipower",
+      "model": "MULTIPOWER (perfil novo v1.0.1, teste)",
+      "profileId": "fullgauge-modbus-rtu-multipower-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 273,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/fullgauge-modbus-rtu-multipower-v1.0.1.json",
+      "vendor": "fullgauge"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "tc-970e",
+      "model": "TC-970E Log +Eco (perfil novo v1.0.1, teste)",
+      "profileId": "fullgauge-modbus-rtu-tc-970e-log-eco-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 239,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/fullgauge-modbus-rtu-tc-970e-log-eco-v1.0.1.json",
+      "vendor": "fullgauge"
+    },
+    {
+      "deviceClass": "refrigeration-controller",
+      "family": "slv-105n46",
+      "model": "SLV 105N46xx (perfil novo v1.0.1, teste)",
+      "profileId": "secop-modbus-rtu-slv-105n46xx-v1.0.1",
+      "protocol": "modbus-rtu",
+      "regs": 96,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/secop-modbus-rtu-slv-105n46xx-v1.0.1.json",
+      "vendor": "secop"
     }
   ],
   "schema": 2
