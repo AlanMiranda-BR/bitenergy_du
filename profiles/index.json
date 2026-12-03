@@ -321,6 +321,16 @@
       "vendor": "carel"
     },
     {
+      "deviceClass": "energy-meter",
+      "family": "EM210",
+      "model": "EM210 AV (perfil novo v1.0.0, teste)",
+      "profileId": "carlogavazzi-modbus-rtu-em210-av-v1.0.0",
+      "protocol": "modbus-rtu",
+      "regs": 79,
+      "url": "https://raw.githubusercontent.com/AlanMiranda-BR/bitenergy_du/main/profiles/bitenergy-profiles/controllers/carlogavazzi-modbus-rtu-em210-av-v1.0.0.json",
+      "vendor": "carlogavazzi"
+    },
+    {
       "deviceClass": "refrigeration-controller",
       "family": "sync",
       "model": "Sync Controller (perfil novo v1.0.0, teste)",
